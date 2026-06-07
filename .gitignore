@@ -27,7 +27,6 @@ ENV/
 .venv/
 
 # IDE / editor files 
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -41,3 +40,5 @@ tmp/
 *.zip
 *.tar.gz
 glove*/
+config.bat
+node_modules
